@@ -1,0 +1,29 @@
+Released result files (everything under results/, and the figures under figures/)
+are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0), with one exception: the Qwen2.5-3B result files
+of Addenda J and K (listed in results/README.md) are released for non-commercial
+research and evaluation use only, under the Qwen RESEARCH LICENSE AGREEMENT
+(full text in LICENSE-QWEN). "Qwen is licensed under the Qwen
+RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved."
+
+Copyright (c) 2026 Atmik Shetty
+
+You are free to share and adapt the material for any purpose, including
+commercially, provided you give appropriate credit, link to the license and
+indicate if changes were made. Full legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Sources
+-------
+The result files contain no text from the underlying datasets. Real documents are
+identified by SHA-1 hashes and stream positions. The files are measurements made on:
+
+- FineWeb-Edu, https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu
+- FineWeb-2, https://huggingface.co/datasets/HuggingFaceFW/fineweb-2
+  Both contain information made available under the ODC Attribution License
+  (ODC-By 1.0), https://opendatacommons.org/licenses/by/1-0/, and are also subject
+  to the Common Crawl Terms of Use, https://commoncrawl.org/terms-of-use.
+- Belebele, https://huggingface.co/datasets/facebook/belebele
+  Licensed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/.
+
+Model checkpoints are not distributed.

@@ -1,0 +1,24 @@
+{
+  "note": "Cost fields are restated as shares of the compute limit registered for this addendum.",
+  "decided": true,
+  "k2": true,
+  "k1": true,
+  "prep_verified": {
+    "k1": true,
+    "k2": true
+  },
+  "k2_total_share": 0.2561,
+  "k1_total_share": 0.968,
+  "measured_s": {
+    "j_seed0": {
+      "g0": 7610.116313457489,
+      "r1": 5399.85006737709,
+      "a1": 5435.8719844818115
+    },
+    "h_psw_seed0": {
+      "pre_g0": 3688.9118967056274,
+      "a1r1": 2596.8313117027283
+    }
+  },
+  "frozen_at": "2026-12-24T14:05:43+0530"
+}

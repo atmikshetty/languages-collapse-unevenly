@@ -1,0 +1,565 @@
+{
+  "smoke": {
+    "name": "smoke",
+    "run_dir": "smoke",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "R": {
+        "name": "R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "A": {
+        "name": "A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "B": {
+        "name": "B",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": true,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "C": {
+        "name": "C",
+        "synthetic": "all",
+        "real_fraction": 0.1,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "D": {
+        "name": "D",
+        "synthetic": "en_only",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "S": {
+        "name": "S",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.1,
+          "bn": 0.15,
+          "sw": 0.15,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "swap"
+      },
+      "A_chained": {
+        "name": "A_chained",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": true,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 600000,
+    "train": {
+      "lr": 2e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": false,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 128,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 1,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  },
+  "pilot": {
+    "name": "pilot",
+    "run_dir": "large",
+    "model": "apertus-1.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-1.5B",
+    "arms": {
+      "R": {
+        "name": "R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "A": {
+        "name": "A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "A_chained": {
+        "name": "A_chained",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": true,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "B": {
+        "name": "B",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": true,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 2,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 2e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 1,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  },
+  "main-small": {
+    "name": "main-small",
+    "run_dir": "main-small",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "R": {
+        "name": "R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "A": {
+        "name": "A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "B": {
+        "name": "B",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": true,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "D": {
+        "name": "D",
+        "synthetic": "en_only",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "S": {
+        "name": "S",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.1,
+          "bn": 0.15,
+          "sw": 0.15,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "swap"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 5,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  },
+  "main-small-s1": {
+    "name": "main-small-s1",
+    "run_dir": "main-small",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "R": {
+        "name": "R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "A": {
+        "name": "A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "S": {
+        "name": "S",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.1,
+          "bn": 0.15,
+          "sw": 0.15,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "swap"
+      },
+      "D": {
+        "name": "D",
+        "synthetic": "en_only",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      1
+    ],
+    "generations": 5,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  },
+  "main-large": {
+    "name": "main-large",
+    "run_dir": "large",
+    "model": "apertus-1.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-1.5B",
+    "arms": {
+      "R": {
+        "name": "R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "A": {
+        "name": "A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "D": {
+        "name": "D",
+        "synthetic": "en_only",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 5,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 2e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 1,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  }
+}

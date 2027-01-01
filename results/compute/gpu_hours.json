@@ -1,0 +1,164 @@
+{
+ "description": "GPU and CPU hours of every experiment in the study, from the job records. Pilots, failed jobs and repeats are included. Some failed H100 jobs are counted at their full wall time, and every A100 job includes a fixed 180 s for start-up, so the hours are upper bounds.",
+ "totals": {
+  "H100 80GB": 44.21,
+  "A100 80GB": 40.28
+ },
+ "experiments": [
+  {
+   "experiment": "Pipeline smoke test (0.5B, 1 generation, 600k tokens)",
+   "launches": 8,
+   "gpu": "H100 80GB",
+   "gpu_hours": 0.789,
+   "cpu_hours": 0.0
+  },
+  {
+   "experiment": "Throughput benchmarks",
+   "launches": 2,
+   "gpu": "H100 80GB",
+   "gpu_hours": 0.229,
+   "cpu_hours": 0.0
+  },
+  {
+   "experiment": "Phase 1 pilot, 1.5B (R, A, A_chained, B; generations 0-2)",
+   "launches": 4,
+   "gpu": "H100 80GB",
+   "gpu_hours": 3.139,
+   "cpu_hours": 0.0
+  },
+  {
+   "experiment": "Phase 1 main, 0.5B seed 0 (R, A, B, C, D, S; 5 generations)",
+   "launches": 28,
+   "gpu": "H100 80GB",
+   "gpu_hours": 8.832,
+   "cpu_hours": 0.0
+  },
+  {
+   "experiment": "Phase 1 main, 0.5B seed 1 (R, A, S, D; 5 generations)",
+   "launches": 7,
+   "gpu": "H100 80GB",
+   "gpu_hours": 4.806,
+   "cpu_hours": 0.0
+  },
+  {
+   "experiment": "Phase 1 main, 1.5B seed 0 (R, A, D; generations 3-5)",
+   "launches": 3,
+   "gpu": "H100 80GB",
+   "gpu_hours": 3.868,
+   "cpu_hours": 0.0
+  },
+  {
+   "experiment": "Phase 2 gate: native recipe, sampler, optimizer and 120M interventions, curvature, positions",
+   "launches": 20,
+   "gpu": "H100 80GB",
+   "gpu_hours": 7.069,
+   "cpu_hours": 0.0
+  },
+  {
+   "experiment": "Phase 2 native-recipe seed band (seeds 1-2)",
+   "launches": 6,
+   "gpu": "H100 80GB",
+   "gpu_hours": 1.599,
+   "cpu_hours": 0.0
+  },
+  {
+   "experiment": "Phase 2 share sweep, seed 0 (2/5/10/30% Swahili)",
+   "launches": 12,
+   "gpu": "H100 80GB",
+   "gpu_hours": 3.176,
+   "cpu_hours": 0.0
+  },
+  {
+   "experiment": "Phase 2 share sweep, second seed (2% and 30% Swahili)",
+   "launches": 5,
+   "gpu": "H100 80GB",
+   "gpu_hours": 1.594,
+   "cpu_hours": 0.0
+  },
+  {
+   "experiment": "Second 1.5B seed (A, R; 5 generations)",
+   "launches": 5,
+   "gpu": "H100 80GB",
+   "gpu_hours": 4.647,
+   "cpu_hours": 0.0
+  },
+  {
+   "experiment": "Addendum D: matched-recipe 30M real control (native replay + matched R30)",
+   "launches": 4,
+   "gpu": "H100 80GB",
+   "gpu_hours": 0.42,
+   "cpu_hours": 0.111
+  },
+  {
+   "experiment": "Addendum E: Qwen2.5-1.5B family replication (A, R; seeds 0-1; 2 generations)",
+   "launches": 8,
+   "gpu": "H100 80GB",
+   "gpu_hours": 4.038,
+   "cpu_hours": 0.155
+  },
+  {
+   "experiment": "Data preparation (CPU)",
+   "launches": 1,
+   "gpu": null,
+   "gpu_hours": 0.0,
+   "cpu_hours": 0.193
+  },
+  {
+   "experiment": "Model download (CPU)",
+   "launches": 1,
+   "gpu": null,
+   "gpu_hours": 0.0,
+   "cpu_hours": 0.058
+  },
+  {
+   "experiment": "Result collection (CPU)",
+   "launches": 7,
+   "gpu": null,
+   "gpu_hours": 0.0,
+   "cpu_hours": 0.394
+  },
+  {
+   "experiment": "Addendum F: extra hi-Latn or English text first (0.5B, seed 0)",
+   "launches": 6,
+   "gpu": "A100 80GB",
+   "gpu_hours": 3.878,
+   "cpu_hours": 0.232
+  },
+  {
+   "experiment": "Addendum G: Qwen2.5-0.5B (seeds 0-2, generation 1)",
+   "launches": 11,
+   "gpu": "A100 80GB",
+   "gpu_hours": 4.929,
+   "cpu_hours": 0.191
+  },
+  {
+   "experiment": "Addendum H: Hindi and Swahili controls, second seeds for F",
+   "launches": 13,
+   "gpu": "A100 80GB",
+   "gpu_hours": 8.761,
+   "cpu_hours": 0.339
+  },
+  {
+   "experiment": "Addendum I: Qwen2.5-0.5B, five generations (seeds 0-1)",
+   "launches": 26,
+   "gpu": "A100 80GB",
+   "gpu_hours": 9.844,
+   "cpu_hours": 0.36,
+   "note": "Includes six launches that failed before the stage started and were repeated under the registered rule."
+  },
+  {
+   "experiment": "Addendum J: Qwen2.5-3B (seed 0, generation 1)",
+   "launches": 6,
+   "gpu": "A100 80GB",
+   "gpu_hours": 5.374,
+   "cpu_hours": 0.202
+  },
+  {
+   "experiment": "Addendum K: second seeds for J and H",
+   "launches": 8,
+   "gpu": "A100 80GB",
+   "gpu_hours": 7.494,
+   "cpu_hours": 0.46
+  }
+ ]
+}

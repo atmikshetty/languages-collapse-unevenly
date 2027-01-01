@@ -1,0 +1,25 @@
+{
+  "sample_cfg": {
+    "prefix_tokens": 32,
+    "max_new_tokens": 1536,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "gpu_memory_utilization": 0.65,
+    "max_num_seqs": 2048,
+    "max_num_batched_tokens": 32768,
+    "engines": 1,
+    "close_capped": false,
+    "stopping_mode": "qg0",
+    "anchor_ckpt": ""
+  },
+  "current_ckpt": "/vol/runs/p2gate-qg0-v1/apertus-0.5b/gen0-default-s0/ckpt",
+  "anchor_ckpt": "/vol/runs/p2gate-qg0-v1/apertus-0.5b/gen0-default-s0/ckpt",
+  "engine_seed": 1223272620,
+  "stop_ids": [
+    2
+  ],
+  "content_backend": "vllm_bfloat16",
+  "hazard_backend": "hf_float32",
+  "cap_policy": "right_censored_open",
+  "version": 1
+}

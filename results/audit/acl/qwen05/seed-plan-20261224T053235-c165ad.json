@@ -1,0 +1,18 @@
+{
+  "note": "Cost fields are restated as shares of the compute limit registered for this addendum.",
+  "admitted": [
+    0,
+    1,
+    2
+  ],
+  "allowed": true,
+  "extra_seeds": 2,
+  "used_share": 0.2066,
+  "per_extra_seed_share": 0.3129,
+  "projected_total_share": 0.9144,
+  "projected_total_share_with_one_more_seed": 1.2273,
+  "measured_s": {
+    "g0": 2802.6250166893005,
+    "r1": 1473.5572125911713
+  }
+}

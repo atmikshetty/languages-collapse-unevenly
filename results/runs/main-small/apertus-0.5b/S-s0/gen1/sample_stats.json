@@ -1,0 +1,29 @@
+{
+  "bn": {
+    "docs": 14836,
+    "loss_tokens": 4590000,
+    "requests": 15014,
+    "mean_len": 309.38258290644376,
+    "seconds": 137.0324902534485,
+    "tok_per_s": 33495.70595637986,
+    "rounds": 2
+  },
+  "sw": {
+    "docs": 17901,
+    "loss_tokens": 4590000,
+    "requests": 18125,
+    "mean_len": 256.4102564102564,
+    "seconds": 130.71672868728638,
+    "tok_per_s": 35114.09783655661,
+    "rounds": 2
+  },
+  "hi_latn": {
+    "docs": 11117,
+    "loss_tokens": 3060000,
+    "requests": 11275,
+    "mean_len": 275.254115318881,
+    "seconds": 90.54441547393799,
+    "tok_per_s": 33795.56855034069,
+    "rounds": 2
+  }
+}

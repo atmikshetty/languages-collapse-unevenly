@@ -1,0 +1,8 @@
+{
+  "generation": 1,
+  "window": "shared_prefix",
+  "variety": "en",
+  "seed_pooling": "arithmetic_mean",
+  "draws": 1000,
+  "nonpositive_draws": 1
+}

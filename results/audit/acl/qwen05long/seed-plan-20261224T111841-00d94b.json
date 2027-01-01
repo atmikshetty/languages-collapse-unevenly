@@ -1,0 +1,27 @@
+{
+  "note": "Cost fields are restated as shares of the compute limit registered for this addendum.",
+  "decided": true,
+  "admitted": [
+    0,
+    1
+  ],
+  "seed2_admitted": false,
+  "used_share": 0.4834,
+  "projected_remaining_s0_s1_share": 0.3576,
+  "projected_seed2_share": 0.4192,
+  "projected_total_share_with_seed2": 1.261,
+  "measured": {
+    "s": {
+      "stage": "s1-s0",
+      "measured_s": 1227.4334144592285
+    },
+    "a": {
+      "stage": "a2-s0",
+      "measured_s": 2904.370313167572
+    },
+    "r": {
+      "stage": "r2-s0",
+      "measured_s": 1458.7929892539978
+    }
+  }
+}

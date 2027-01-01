@@ -1,0 +1,57 @@
+{
+  "en": {
+    "docs": 64929,
+    "loss_tokens": 15300000,
+    "requests": 65693,
+    "mean_len": 235.6420089636372,
+    "seconds": 321.63065004348755,
+    "tok_per_s": 47570.09320452293,
+    "rounds": 2,
+    "capped_docs": 4573,
+    "capped_fraction": 0.07043077823468712
+  },
+  "hi": {
+    "docs": 16635,
+    "loss_tokens": 4590000,
+    "requests": 16836,
+    "mean_len": 275.92425608656447,
+    "seconds": 96.60850048065186,
+    "tok_per_s": 47511.34710883186,
+    "rounds": 2,
+    "capped_docs": 1488,
+    "capped_fraction": 0.08944995491433724
+  },
+  "bn": {
+    "docs": 16047,
+    "loss_tokens": 4590000,
+    "requests": 16259,
+    "mean_len": 286.03477285473923,
+    "seconds": 95.83689737319946,
+    "tok_per_s": 47893.871001750325,
+    "rounds": 2,
+    "capped_docs": 1478,
+    "capped_fraction": 0.09210444319810557
+  },
+  "sw": {
+    "docs": 13977,
+    "loss_tokens": 3060000,
+    "requests": 14184,
+    "mean_len": 218.9311010946555,
+    "seconds": 65.82140874862671,
+    "tok_per_s": 46489.43342562299,
+    "rounds": 2,
+    "capped_docs": 683,
+    "capped_fraction": 0.04886599413321886
+  },
+  "hi_latn": {
+    "docs": 13878,
+    "loss_tokens": 3060000,
+    "requests": 14228,
+    "mean_len": 220.4928664072633,
+    "seconds": 66.48914790153503,
+    "tok_per_s": 46022.54798830643,
+    "rounds": 2,
+    "capped_docs": 882,
+    "capped_fraction": 0.06355382619974059
+  }
+}

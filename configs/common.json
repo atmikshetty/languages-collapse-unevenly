@@ -1,0 +1,77 @@
+{
+  "languages": [
+    "en",
+    "hi",
+    "bn",
+    "sw",
+    "hi_latn"
+  ],
+  "sources": {
+    "en": {
+      "dataset": "HuggingFaceFW/fineweb-edu",
+      "config": "sample-10BT",
+      "text_field": "text"
+    },
+    "hi": {
+      "dataset": "HuggingFaceFW/fineweb-2",
+      "config": "hin_Deva",
+      "text_field": "text"
+    },
+    "bn": {
+      "dataset": "HuggingFaceFW/fineweb-2",
+      "config": "ben_Beng",
+      "text_field": "text"
+    },
+    "sw": {
+      "dataset": "HuggingFaceFW/fineweb-2",
+      "config": "swh_Latn",
+      "text_field": "text"
+    },
+    "hi_latn": {
+      "dataset": "HuggingFaceFW/fineweb-2",
+      "config": "hin_Latn",
+      "text_field": "text"
+    }
+  },
+  "belebele": {
+    "en": "eng_Latn",
+    "hi": "hin_Deva",
+    "bn": "ben_Beng",
+    "sw": "swh_Latn",
+    "hi_latn": "hin_Latn"
+  },
+  "default_shares": {
+    "en": 0.5,
+    "hi": 0.15,
+    "bn": 0.15,
+    "sw": 0.1,
+    "hi_latn": 0.1
+  },
+  "swap_shares": {
+    "en": 0.5,
+    "hi": 0.1,
+    "bn": 0.15,
+    "sw": 0.15,
+    "hi_latn": 0.1
+  },
+  "models": {
+    "apertus-0.5b": "swiss-ai/Apertus-v1.1-0.5B",
+    "apertus-1.5b": "swiss-ai/Apertus-v1.1-1.5B",
+    "qwen2.5-1.5b": "Qwen/Qwen2.5-1.5B",
+    "qwen2.5-0.5b": "Qwen/Qwen2.5-0.5B",
+    "qwen2.5-3b": "Qwen/Qwen2.5-3B"
+  },
+  "heldout_docs": 1000,
+  "heldout_max_tokens": 1024,
+  "prefix_docs": 60000,
+  "max_generations": 5,
+  "max_tokens_per_gen": 30000000,
+  "slice_headroom": 1.05,
+  "real_slice_tokens_legacy": {
+    "en": 15750000,
+    "hi": 4725000,
+    "bn": 4725000,
+    "sw": 4725000,
+    "hi_latn": 3150000
+  }
+}

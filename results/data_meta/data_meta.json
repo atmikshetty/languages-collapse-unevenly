@@ -1,0 +1,74 @@
+{
+  "en": {
+    "lang": "en",
+    "train_docs": 104457,
+    "train_tokens": 94500192,
+    "heldout_docs": 1000,
+    "prefix_docs": 60000,
+    "tail_docs": 100,
+    "word_types": 622644,
+    "rare_vocab": 202727
+  },
+  "hi": {
+    "lang": "hi",
+    "train_docs": 33211,
+    "train_tokens": 28350321,
+    "heldout_docs": 1000,
+    "prefix_docs": 60000,
+    "tail_docs": 100,
+    "word_types": 274915,
+    "rare_vocab": 84131
+  },
+  "bn": {
+    "lang": "bn",
+    "train_docs": 29823,
+    "train_tokens": 28352736,
+    "heldout_docs": 1000,
+    "prefix_docs": 60000,
+    "tail_docs": 100,
+    "word_types": 411254,
+    "rare_vocab": 113554
+  },
+  "sw": {
+    "lang": "sw",
+    "train_docs": 32920,
+    "train_tokens": 28350059,
+    "heldout_docs": 1000,
+    "prefix_docs": 60000,
+    "tail_docs": 100,
+    "word_types": 440378,
+    "rare_vocab": 122634
+  },
+  "hi_latn": {
+    "lang": "hi_latn",
+    "train_docs": 14029,
+    "train_tokens": 18901846,
+    "heldout_docs": 1000,
+    "prefix_docs": 60000,
+    "tail_docs": 100,
+    "word_types": 264059,
+    "rare_vocab": 78167
+  },
+  "belebele": {
+    "en": [
+      488,
+      900
+    ],
+    "hi": [
+      488,
+      900
+    ],
+    "bn": [
+      488,
+      900
+    ],
+    "sw": [
+      488,
+      900
+    ],
+    "hi_latn": [
+      488,
+      900
+    ]
+  }
+}

@@ -1,0 +1,1426 @@
+{
+  "schema_version": 1,
+  "checkpoint": "/vol/runs/p2gate-native-v1/apertus-0.5b/gen0-default-s0/ckpt",
+  "root": "/vol",
+  "device": "cuda",
+  "objective": "sum of target NLL / target count (nats/token, includes EOS; excludes BOS/pad)",
+  "hessian_method": "Rademacher double-backprop; shared probes across documents",
+  "standard_error_scope": "Monte Carlo probes only, conditional on selected documents",
+  "fisher_note": "document mode is squared mean-NLL gradients, not token Fisher",
+  "parameter_subset": {
+    "last_k_layers": 1,
+    "parameter_pattern": null
+  },
+  "languages": {
+    "en": {
+      "documents": [
+        {
+          "doc_index": 7,
+          "target_count": 469,
+          "nll": 1.9490996599197388,
+          "hessian": {
+            "trace": 681.6040121034175,
+            "standard_error": 63.223998977455324,
+            "probe_count": 2,
+            "probe_values": [
+              744.8280110808728,
+              618.3800131259621
+            ]
+          },
+          "fisher": {
+            "trace": 1.571368454083308,
+            "sum_squared_gradient_norms": 1.571368454083308,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 19,
+          "target_count": 253,
+          "nll": 3.4709348678588867,
+          "hessian": {
+            "trace": 1005.5240154989767,
+            "standard_error": 31.3720971641676,
+            "probe_count": 2,
+            "probe_values": [
+              974.1519183348091,
+              1036.8961126631443
+            ]
+          },
+          "fisher": {
+            "trace": 4.311516163301576,
+            "sum_squared_gradient_norms": 4.311516163301576,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 44,
+          "target_count": 862,
+          "nll": 1.9974573850631714,
+          "hessian": {
+            "trace": 1088.998804385244,
+            "standard_error": 1.8666104930729261,
+            "probe_count": 2,
+            "probe_values": [
+              1090.865414878317,
+              1087.1321938921712
+            ]
+          },
+          "fisher": {
+            "trace": 1.1115898229632726,
+            "sum_squared_gradient_norms": 1.1115898229632726,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 142,
+          "target_count": 1023,
+          "nll": 2.6741530895233154,
+          "hessian": {
+            "trace": 860.0038273906324,
+            "standard_error": 2.589962863786127,
+            "probe_count": 2,
+            "probe_values": [
+              862.5937902544185,
+              857.4138645268463
+            ]
+          },
+          "fisher": {
+            "trace": 1.0222694924575617,
+            "sum_squared_gradient_norms": 1.0222694924575617,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 186,
+          "target_count": 477,
+          "nll": 2.19887113571167,
+          "hessian": {
+            "trace": 670.0760726258948,
+            "standard_error": 22.37320994452807,
+            "probe_count": 2,
+            "probe_values": [
+              692.4492825704228,
+              647.7028626813667
+            ]
+          },
+          "fisher": {
+            "trace": 1.636221789514857,
+            "sum_squared_gradient_norms": 1.636221789514857,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 199,
+          "target_count": 325,
+          "nll": 2.594428777694702,
+          "hessian": {
+            "trace": 894.5987589030574,
+            "standard_error": 29.87075975819198,
+            "probe_count": 2,
+            "probe_values": [
+              924.4695186612494,
+              864.7279991448654
+            ]
+          },
+          "fisher": {
+            "trace": 2.672584360815592,
+            "sum_squared_gradient_norms": 2.672584360815592,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 431,
+          "target_count": 1019,
+          "nll": 2.555130958557129,
+          "hessian": {
+            "trace": 898.9131150782428,
+            "standard_error": 30.027495977168883,
+            "probe_count": 2,
+            "probe_values": [
+              928.9406110554116,
+              868.8856191010739
+            ]
+          },
+          "fisher": {
+            "trace": 0.9618001194606707,
+            "sum_squared_gradient_norms": 0.9618001194606707,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 492,
+          "target_count": 832,
+          "nll": 2.3133037090301514,
+          "hessian": {
+            "trace": 881.7473893261763,
+            "standard_error": 103.67248648509735,
+            "probe_count": 2,
+            "probe_values": [
+              985.4198758112736,
+              778.0749028410789
+            ]
+          },
+          "fisher": {
+            "trace": 1.0454794943892758,
+            "sum_squared_gradient_norms": 1.0454794943892758,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 663,
+          "target_count": 1023,
+          "nll": 2.984351634979248,
+          "hessian": {
+            "trace": 1044.3136358528268,
+            "standard_error": 109.95666280039507,
+            "probe_count": 2,
+            "probe_values": [
+              1154.2702986532217,
+              934.3569730524316
+            ]
+          },
+          "fisher": {
+            "trace": 1.1156324810962528,
+            "sum_squared_gradient_norms": 1.1156324810962528,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 722,
+          "target_count": 913,
+          "nll": 3.63307523727417,
+          "hessian": {
+            "trace": 950.9317258467057,
+            "standard_error": 9.441017348938203,
+            "probe_count": 2,
+            "probe_values": [
+              960.3727431956439,
+              941.4907084977675
+            ]
+          },
+          "fisher": {
+            "trace": 1.337763509311592,
+            "sum_squared_gradient_norms": 1.337763509311592,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        }
+      ],
+      "parameter_names": [
+        "model.layers.19.self_attn.q_proj.weight",
+        "model.layers.19.self_attn.k_proj.weight",
+        "model.layers.19.self_attn.v_proj.weight",
+        "model.layers.19.self_attn.o_proj.weight",
+        "model.layers.19.self_attn.q_norm.weight",
+        "model.layers.19.self_attn.k_norm.weight",
+        "model.layers.19.mlp.up_proj.weight",
+        "model.layers.19.mlp.down_proj.weight",
+        "model.layers.19.mlp.act_fn.alpha_p",
+        "model.layers.19.mlp.act_fn.alpha_n",
+        "model.layers.19.attention_layernorm.weight",
+        "model.layers.19.feedforward_layernorm.weight"
+      ],
+      "parameter_count": 15206530,
+      "seed": 0,
+      "micro_batch": 1,
+      "bf16_autocast": false,
+      "fisher_mode": "document",
+      "summary": {
+        "document_count": 10,
+        "target_count": 7196,
+        "nll": 2.645932263752167,
+        "hessian": {
+          "trace": 915.658898421912,
+          "standard_error": 39.50977283188536,
+          "probe_count": 2,
+          "probe_values": [
+            955.1686712537974,
+            876.1491255900266
+          ]
+        },
+        "fisher": {
+          "trace": 1.6786225687393959,
+          "sum_squared_gradient_norms": 16.78622568739396,
+          "example_count": 10,
+          "example_unit": "document_mean_nll",
+          "standard_error": null,
+          "probe_count": 0
+        }
+      },
+      "selection": {
+        "scope": "tail",
+        "available_documents": 100,
+        "selected_documents": 10,
+        "max_docs": 10,
+        "sampling": "uniform_without_replacement_seeded_then_sorted"
+      }
+    },
+    "hi": {
+      "documents": [
+        {
+          "doc_index": 12,
+          "target_count": 1023,
+          "nll": 3.719986915588379,
+          "hessian": {
+            "trace": 887.7277719368511,
+            "standard_error": 18.048295221784997,
+            "probe_count": 2,
+            "probe_values": [
+              869.6794767150661,
+              905.7760671586361
+            ]
+          },
+          "fisher": {
+            "trace": 2.118551664063237,
+            "sum_squared_gradient_norms": 2.118551664063237,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 42,
+          "target_count": 1023,
+          "nll": 1.9805864095687866,
+          "hessian": {
+            "trace": 735.4051989254492,
+            "standard_error": 36.672440648750126,
+            "probe_count": 2,
+            "probe_values": [
+              698.7327582766991,
+              772.0776395741993
+            ]
+          },
+          "fisher": {
+            "trace": 0.9050799655316674,
+            "sum_squared_gradient_norms": 0.9050799655316674,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 101,
+          "target_count": 1023,
+          "nll": 2.181774377822876,
+          "hessian": {
+            "trace": 722.2395830164558,
+            "standard_error": 53.283013332651024,
+            "probe_count": 2,
+            "probe_values": [
+              668.9565696838047,
+              775.5225963491067
+            ]
+          },
+          "fisher": {
+            "trace": 0.8036784501769296,
+            "sum_squared_gradient_norms": 0.8036784501769296,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 158,
+          "target_count": 193,
+          "nll": 2.596865177154541,
+          "hessian": {
+            "trace": 757.4026753068752,
+            "standard_error": 3.561022822034431,
+            "probe_count": 2,
+            "probe_values": [
+              753.8416524848408,
+              760.9636981289096
+            ]
+          },
+          "fisher": {
+            "trace": 4.267805879103556,
+            "sum_squared_gradient_norms": 4.267805879103556,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 234,
+          "target_count": 281,
+          "nll": 4.465572357177734,
+          "hessian": {
+            "trace": 1360.5211532626527,
+            "standard_error": 8.90776516143626,
+            "probe_count": 2,
+            "probe_values": [
+              1369.428918424089,
+              1351.6133881012165
+            ]
+          },
+          "fisher": {
+            "trace": 7.818689353971718,
+            "sum_squared_gradient_norms": 7.818689353971718,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 256,
+          "target_count": 1023,
+          "nll": 2.9606897830963135,
+          "hessian": {
+            "trace": 1120.5469147028894,
+            "standard_error": 12.629655750507368,
+            "probe_count": 2,
+            "probe_values": [
+              1107.917258952382,
+              1133.1765704533968
+            ]
+          },
+          "fisher": {
+            "trace": 1.5621836848272843,
+            "sum_squared_gradient_norms": 1.5621836848272843,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 438,
+          "target_count": 402,
+          "nll": 2.1271872520446777,
+          "hessian": {
+            "trace": 794.9761744811947,
+            "standard_error": 27.26630610151028,
+            "probe_count": 2,
+            "probe_values": [
+              767.7098683796844,
+              822.242480582705
+            ]
+          },
+          "fisher": {
+            "trace": 2.3548590130879274,
+            "sum_squared_gradient_norms": 2.3548590130879274,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 588,
+          "target_count": 151,
+          "nll": 2.9673573970794678,
+          "hessian": {
+            "trace": 1022.1995273954655,
+            "standard_error": 61.34296907314149,
+            "probe_count": 2,
+            "probe_values": [
+              1083.542496468607,
+              960.856558322324
+            ]
+          },
+          "fisher": {
+            "trace": 6.9653226593804725,
+            "sum_squared_gradient_norms": 6.9653226593804725,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 798,
+          "target_count": 1023,
+          "nll": 3.5228235721588135,
+          "hessian": {
+            "trace": 1051.0037688968966,
+            "standard_error": 46.24880857205926,
+            "probe_count": 2,
+            "probe_values": [
+              1004.7549603248374,
+              1097.252577468956
+            ]
+          },
+          "fisher": {
+            "trace": 1.375071700198525,
+            "sum_squared_gradient_norms": 1.375071700198525,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 833,
+          "target_count": 576,
+          "nll": 3.4666054248809814,
+          "hessian": {
+            "trace": 866.2099276399979,
+            "standard_error": 18.28760668785435,
+            "probe_count": 2,
+            "probe_values": [
+              847.9223209521435,
+              884.4975343278522
+            ]
+          },
+          "fisher": {
+            "trace": 1.8476845940691293,
+            "sum_squared_gradient_norms": 1.8476845940691293,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        }
+      ],
+      "parameter_names": [
+        "model.layers.19.self_attn.q_proj.weight",
+        "model.layers.19.self_attn.k_proj.weight",
+        "model.layers.19.self_attn.v_proj.weight",
+        "model.layers.19.self_attn.o_proj.weight",
+        "model.layers.19.self_attn.q_norm.weight",
+        "model.layers.19.self_attn.k_norm.weight",
+        "model.layers.19.mlp.up_proj.weight",
+        "model.layers.19.mlp.down_proj.weight",
+        "model.layers.19.mlp.act_fn.alpha_p",
+        "model.layers.19.mlp.act_fn.alpha_n",
+        "model.layers.19.attention_layernorm.weight",
+        "model.layers.19.feedforward_layernorm.weight"
+      ],
+      "parameter_count": 15206530,
+      "seed": 0,
+      "micro_batch": 1,
+      "bf16_autocast": false,
+      "fisher_mode": "document",
+      "summary": {
+        "document_count": 10,
+        "target_count": 6718,
+        "nll": 2.9401997084169027,
+        "hessian": {
+          "trace": 911.307993664837,
+          "standard_error": 26.962880024724768,
+          "probe_count": 2,
+          "probe_values": [
+            884.3451136401122,
+            938.2708736895618
+          ]
+        },
+        "fisher": {
+          "trace": 3.0018926964410446,
+          "sum_squared_gradient_norms": 30.018926964410447,
+          "example_count": 10,
+          "example_unit": "document_mean_nll",
+          "standard_error": null,
+          "probe_count": 0
+        }
+      },
+      "selection": {
+        "scope": "tail",
+        "available_documents": 100,
+        "selected_documents": 10,
+        "max_docs": 10,
+        "sampling": "uniform_without_replacement_seeded_then_sorted"
+      }
+    },
+    "bn": {
+      "documents": [
+        {
+          "doc_index": 18,
+          "target_count": 447,
+          "nll": 2.2745437622070312,
+          "hessian": {
+            "trace": 1076.4967663063653,
+            "standard_error": 38.16133890919912,
+            "probe_count": 2,
+            "probe_values": [
+              1038.335427397166,
+              1114.6581052155643
+            ]
+          },
+          "fisher": {
+            "trace": 3.067792289644225,
+            "sum_squared_gradient_norms": 3.067792289644225,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 58,
+          "target_count": 801,
+          "nll": 2.3066086769104004,
+          "hessian": {
+            "trace": 1054.2410795426088,
+            "standard_error": 109.53843057427707,
+            "probe_count": 2,
+            "probe_values": [
+              944.7026489683317,
+              1163.7795101168858
+            ]
+          },
+          "fisher": {
+            "trace": 1.3800054186229758,
+            "sum_squared_gradient_norms": 1.3800054186229758,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 104,
+          "target_count": 672,
+          "nll": 2.7011120319366455,
+          "hessian": {
+            "trace": 1233.5808328198389,
+            "standard_error": 122.32717167508031,
+            "probe_count": 2,
+            "probe_values": [
+              1111.2536611447586,
+              1355.9080044949192
+            ]
+          },
+          "fisher": {
+            "trace": 2.003215286573943,
+            "sum_squared_gradient_norms": 2.003215286573943,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 285,
+          "target_count": 1023,
+          "nll": 3.11044979095459,
+          "hessian": {
+            "trace": 1165.0154994295249,
+            "standard_error": 103.41730455837683,
+            "probe_count": 2,
+            "probe_values": [
+              1061.598194871148,
+              1268.4328039879017
+            ]
+          },
+          "fisher": {
+            "trace": 1.7346187695687278,
+            "sum_squared_gradient_norms": 1.7346187695687278,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 358,
+          "target_count": 369,
+          "nll": 2.3809192180633545,
+          "hessian": {
+            "trace": 1084.4221361032742,
+            "standard_error": 9.434437075781716,
+            "probe_count": 2,
+            "probe_values": [
+              1074.9876990274925,
+              1093.8565731790559
+            ]
+          },
+          "fisher": {
+            "trace": 2.9969314233555155,
+            "sum_squared_gradient_norms": 2.9969314233555155,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 368,
+          "target_count": 833,
+          "nll": 2.118204116821289,
+          "hessian": {
+            "trace": 1107.47061936219,
+            "standard_error": 103.38107375084422,
+            "probe_count": 2,
+            "probe_values": [
+              1004.0895456113459,
+              1210.8516931130343
+            ]
+          },
+          "fisher": {
+            "trace": 1.4691512729193283,
+            "sum_squared_gradient_norms": 1.4691512729193283,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 549,
+          "target_count": 1023,
+          "nll": 2.8141496181488037,
+          "hessian": {
+            "trace": 1362.512800810648,
+            "standard_error": 165.97246419749297,
+            "probe_count": 2,
+            "probe_values": [
+              1196.5403366131552,
+              1528.4852650081411
+            ]
+          },
+          "fisher": {
+            "trace": 1.3848929713171778,
+            "sum_squared_gradient_norms": 1.3848929713171778,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 620,
+          "target_count": 661,
+          "nll": 2.3958165645599365,
+          "hessian": {
+            "trace": 1229.3954826172917,
+            "standard_error": 52.49038257392692,
+            "probe_count": 2,
+            "probe_values": [
+              1176.9051000433647,
+              1281.8858651912185
+            ]
+          },
+          "fisher": {
+            "trace": 1.7482762311903153,
+            "sum_squared_gradient_norms": 1.7482762311903153,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 770,
+          "target_count": 1023,
+          "nll": 1.9851607084274292,
+          "hessian": {
+            "trace": 972.2818554621423,
+            "standard_error": 99.69689431365748,
+            "probe_count": 2,
+            "probe_values": [
+              872.5849611484848,
+              1071.9787497757998
+            ]
+          },
+          "fisher": {
+            "trace": 1.0620000322977519,
+            "sum_squared_gradient_norms": 1.0620000322977519,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 804,
+          "target_count": 1023,
+          "nll": 3.4551732540130615,
+          "hessian": {
+            "trace": 1001.1417280561725,
+            "standard_error": 13.499827405367853,
+            "probe_count": 2,
+            "probe_values": [
+              987.6419006508046,
+              1014.6415554615403
+            ]
+          },
+          "fisher": {
+            "trace": 1.6708969234048647,
+            "sum_squared_gradient_norms": 1.6708969234048647,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        }
+      ],
+      "parameter_names": [
+        "model.layers.19.self_attn.q_proj.weight",
+        "model.layers.19.self_attn.k_proj.weight",
+        "model.layers.19.self_attn.v_proj.weight",
+        "model.layers.19.self_attn.o_proj.weight",
+        "model.layers.19.self_attn.q_norm.weight",
+        "model.layers.19.self_attn.k_norm.weight",
+        "model.layers.19.mlp.up_proj.weight",
+        "model.layers.19.mlp.down_proj.weight",
+        "model.layers.19.mlp.act_fn.alpha_p",
+        "model.layers.19.mlp.act_fn.alpha_n",
+        "model.layers.19.attention_layernorm.weight",
+        "model.layers.19.feedforward_layernorm.weight"
+      ],
+      "parameter_count": 15206530,
+      "seed": 0,
+      "micro_batch": 1,
+      "bf16_autocast": false,
+      "fisher_mode": "document",
+      "summary": {
+        "document_count": 10,
+        "target_count": 7875,
+        "nll": 2.6072948198621235,
+        "hessian": {
+          "trace": 1129.4459002099406,
+          "standard_error": 89.22947620325863,
+          "probe_count": 2,
+          "probe_values": [
+            1040.216424006682,
+            1218.6753764131993
+          ]
+        },
+        "fisher": {
+          "trace": 1.8517780618894826,
+          "sum_squared_gradient_norms": 18.517780618894825,
+          "example_count": 10,
+          "example_unit": "document_mean_nll",
+          "standard_error": null,
+          "probe_count": 0
+        }
+      },
+      "selection": {
+        "scope": "tail",
+        "available_documents": 100,
+        "selected_documents": 10,
+        "max_docs": 10,
+        "sampling": "uniform_without_replacement_seeded_then_sorted"
+      }
+    },
+    "sw": {
+      "documents": [
+        {
+          "doc_index": 7,
+          "target_count": 156,
+          "nll": 4.636539936065674,
+          "hessian": {
+            "trace": 1327.1943936348118,
+            "standard_error": 62.225500942238796,
+            "probe_count": 2,
+            "probe_values": [
+              1389.4198945770506,
+              1264.968892692573
+            ]
+          },
+          "fisher": {
+            "trace": 9.018299808930452,
+            "sum_squared_gradient_norms": 9.018299808930452,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 35,
+          "target_count": 168,
+          "nll": 3.2267866134643555,
+          "hessian": {
+            "trace": 1092.6055016068763,
+            "standard_error": 84.70173202151875,
+            "probe_count": 2,
+            "probe_values": [
+              1007.9037695853574,
+              1177.307233628395
+            ]
+          },
+          "fisher": {
+            "trace": 6.925037228307747,
+            "sum_squared_gradient_norms": 6.925037228307747,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 60,
+          "target_count": 861,
+          "nll": 4.150716304779053,
+          "hessian": {
+            "trace": 1496.472706872407,
+            "standard_error": 67.60030313301831,
+            "probe_count": 2,
+            "probe_values": [
+              1564.0730100054252,
+              1428.8724037393886
+            ]
+          },
+          "fisher": {
+            "trace": 1.6476546552589915,
+            "sum_squared_gradient_norms": 1.6476546552589915,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 161,
+          "target_count": 1023,
+          "nll": 3.394289016723633,
+          "hessian": {
+            "trace": 1460.8165333221928,
+            "standard_error": 4.244600511266071,
+            "probe_count": 2,
+            "probe_values": [
+              1456.5719328109267,
+              1465.0611338334588
+            ]
+          },
+          "fisher": {
+            "trace": 1.6528703209064215,
+            "sum_squared_gradient_norms": 1.6528703209064215,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 207,
+          "target_count": 95,
+          "nll": 5.081485271453857,
+          "hessian": {
+            "trace": 1521.1380680453108,
+            "standard_error": 19.473390146274937,
+            "probe_count": 2,
+            "probe_values": [
+              1540.6114581915858,
+              1501.664677899036
+            ]
+          },
+          "fisher": {
+            "trace": 18.508902974824153,
+            "sum_squared_gradient_norms": 18.508902974824153,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 213,
+          "target_count": 147,
+          "nll": 3.1575136184692383,
+          "hessian": {
+            "trace": 1394.8499397349437,
+            "standard_error": 85.38723993652138,
+            "probe_count": 2,
+            "probe_values": [
+              1480.2371796714651,
+              1309.4626997984224
+            ]
+          },
+          "fisher": {
+            "trace": 9.425316653543781,
+            "sum_squared_gradient_norms": 9.425316653543781,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 466,
+          "target_count": 1023,
+          "nll": 2.4716811180114746,
+          "hessian": {
+            "trace": 992.7063285028785,
+            "standard_error": 64.96235121229392,
+            "probe_count": 2,
+            "probe_values": [
+              1057.6686797151724,
+              927.7439772905846
+            ]
+          },
+          "fisher": {
+            "trace": 1.1694218776606615,
+            "sum_squared_gradient_norms": 1.1694218776606615,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 620,
+          "target_count": 494,
+          "nll": 4.130502223968506,
+          "hessian": {
+            "trace": 1639.4526018538327,
+            "standard_error": 12.053563341950849,
+            "probe_count": 2,
+            "probe_values": [
+              1627.3990385118818,
+              1651.5061651957835
+            ]
+          },
+          "fisher": {
+            "trace": 3.7796855549145003,
+            "sum_squared_gradient_norms": 3.7796855549145003,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 785,
+          "target_count": 243,
+          "nll": 2.955843925476074,
+          "hessian": {
+            "trace": 1519.3472495249302,
+            "standard_error": 76.94527040918456,
+            "probe_count": 2,
+            "probe_values": [
+              1596.2925199341148,
+              1442.4019791157457
+            ]
+          },
+          "fisher": {
+            "trace": 5.091513715971527,
+            "sum_squared_gradient_norms": 5.091513715971527,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 798,
+          "target_count": 293,
+          "nll": 3.0270450115203857,
+          "hessian": {
+            "trace": 976.3079139809724,
+            "standard_error": 2.281834987166633,
+            "probe_count": 2,
+            "probe_values": [
+              974.0260789938058,
+              978.589748968139
+            ]
+          },
+          "fisher": {
+            "trace": 3.8990021173321945,
+            "sum_squared_gradient_norms": 3.8990021173321945,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        }
+      ],
+      "parameter_names": [
+        "model.layers.19.self_attn.q_proj.weight",
+        "model.layers.19.self_attn.k_proj.weight",
+        "model.layers.19.self_attn.v_proj.weight",
+        "model.layers.19.self_attn.o_proj.weight",
+        "model.layers.19.self_attn.q_norm.weight",
+        "model.layers.19.self_attn.k_norm.weight",
+        "model.layers.19.mlp.up_proj.weight",
+        "model.layers.19.mlp.down_proj.weight",
+        "model.layers.19.mlp.act_fn.alpha_p",
+        "model.layers.19.mlp.act_fn.alpha_n",
+        "model.layers.19.attention_layernorm.weight",
+        "model.layers.19.feedforward_layernorm.weight"
+      ],
+      "parameter_count": 15206530,
+      "seed": 0,
+      "micro_batch": 1,
+      "bf16_autocast": false,
+      "fisher_mode": "document",
+      "summary": {
+        "document_count": 10,
+        "target_count": 4503,
+        "nll": 3.4271846615471313,
+        "hessian": {
+          "trace": 1333.2705266029966,
+          "standard_error": 31.59492921027936,
+          "probe_count": 2,
+          "probe_values": [
+            1364.865455813276,
+            1301.6755973927172
+          ]
+        },
+        "fisher": {
+          "trace": 6.111770490765043,
+          "sum_squared_gradient_norms": 61.11770490765043,
+          "example_count": 10,
+          "example_unit": "document_mean_nll",
+          "standard_error": null,
+          "probe_count": 0
+        }
+      },
+      "selection": {
+        "scope": "tail",
+        "available_documents": 100,
+        "selected_documents": 10,
+        "max_docs": 10,
+        "sampling": "uniform_without_replacement_seeded_then_sorted"
+      }
+    },
+    "hi_latn": {
+      "documents": [
+        {
+          "doc_index": 4,
+          "target_count": 1023,
+          "nll": 3.2796425819396973,
+          "hessian": {
+            "trace": 1174.0859737334813,
+            "standard_error": 58.243894687257125,
+            "probe_count": 2,
+            "probe_values": [
+              1115.8420790462242,
+              1232.3298684207384
+            ]
+          },
+          "fisher": {
+            "trace": 1.3171448756857307,
+            "sum_squared_gradient_norms": 1.3171448756857307,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 17,
+          "target_count": 1023,
+          "nll": 3.300513744354248,
+          "hessian": {
+            "trace": 1270.0760500177805,
+            "standard_error": 30.05852740784553,
+            "probe_count": 2,
+            "probe_values": [
+              1240.017522609935,
+              1300.134577425626
+            ]
+          },
+          "fisher": {
+            "trace": 2.172369518902801,
+            "sum_squared_gradient_norms": 2.172369518902801,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 59,
+          "target_count": 333,
+          "nll": 4.083925724029541,
+          "hessian": {
+            "trace": 1505.0558921630832,
+            "standard_error": 1.2103846705120986,
+            "probe_count": 2,
+            "probe_values": [
+              1503.845507492571,
+              1506.2662768335952
+            ]
+          },
+          "fisher": {
+            "trace": 4.771268103052562,
+            "sum_squared_gradient_norms": 4.771268103052562,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 145,
+          "target_count": 1017,
+          "nll": 3.506223440170288,
+          "hessian": {
+            "trace": 1470.549129121954,
+            "standard_error": 89.9167915659416,
+            "probe_count": 2,
+            "probe_values": [
+              1380.6323375560123,
+              1560.4659206878955
+            ]
+          },
+          "fisher": {
+            "trace": 2.5184894355669765,
+            "sum_squared_gradient_norms": 2.5184894355669765,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 217,
+          "target_count": 1023,
+          "nll": 3.8694846630096436,
+          "hessian": {
+            "trace": 1008.4269278184421,
+            "standard_error": 73.57285006974269,
+            "probe_count": 2,
+            "probe_values": [
+              934.8540777486994,
+              1081.9997778881848
+            ]
+          },
+          "fisher": {
+            "trace": 1.3602793411547023,
+            "sum_squared_gradient_norms": 1.3602793411547023,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 253,
+          "target_count": 585,
+          "nll": 3.8841211795806885,
+          "hessian": {
+            "trace": 1254.7382025026013,
+            "standard_error": 131.9564696176211,
+            "probe_count": 2,
+            "probe_values": [
+              1122.78173288498,
+              1386.6946721202223
+            ]
+          },
+          "fisher": {
+            "trace": 2.4009423580591163,
+            "sum_squared_gradient_norms": 2.4009423580591163,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 486,
+          "target_count": 210,
+          "nll": 5.35666561126709,
+          "hessian": {
+            "trace": 1423.2360276448903,
+            "standard_error": 97.42736511648184,
+            "probe_count": 2,
+            "probe_values": [
+              1325.8086625284084,
+              1520.663392761372
+            ]
+          },
+          "fisher": {
+            "trace": 8.109953284446915,
+            "sum_squared_gradient_norms": 8.109953284446915,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 635,
+          "target_count": 151,
+          "nll": 5.259495258331299,
+          "hessian": {
+            "trace": 1566.8701895884637,
+            "standard_error": 98.68340159170441,
+            "probe_count": 2,
+            "probe_values": [
+              1468.1867879967592,
+              1665.553591180168
+            ]
+          },
+          "fisher": {
+            "trace": 12.334246461136582,
+            "sum_squared_gradient_norms": 12.334246461136582,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 833,
+          "target_count": 211,
+          "nll": 2.233050584793091,
+          "hessian": {
+            "trace": 1010.367212305038,
+            "standard_error": 1.7635531793158634,
+            "probe_count": 2,
+            "probe_values": [
+              1012.1307654843539,
+              1008.6036591257222
+            ]
+          },
+          "fisher": {
+            "trace": 5.126573828103032,
+            "sum_squared_gradient_norms": 5.126573828103032,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        },
+        {
+          "doc_index": 869,
+          "target_count": 749,
+          "nll": 4.003175735473633,
+          "hessian": {
+            "trace": 1397.950249005963,
+            "standard_error": 62.55675103426938,
+            "probe_count": 2,
+            "probe_values": [
+              1335.3934979716937,
+              1460.5070000402325
+            ]
+          },
+          "fisher": {
+            "trace": 2.6288608754423106,
+            "sum_squared_gradient_norms": 2.6288608754423106,
+            "example_count": 1,
+            "standard_error": null,
+            "probe_count": 0,
+            "example_unit": "document_mean_nll"
+          },
+          "tail": true
+        }
+      ],
+      "parameter_names": [
+        "model.layers.19.self_attn.q_proj.weight",
+        "model.layers.19.self_attn.k_proj.weight",
+        "model.layers.19.self_attn.v_proj.weight",
+        "model.layers.19.self_attn.o_proj.weight",
+        "model.layers.19.self_attn.q_norm.weight",
+        "model.layers.19.self_attn.k_norm.weight",
+        "model.layers.19.mlp.up_proj.weight",
+        "model.layers.19.mlp.down_proj.weight",
+        "model.layers.19.mlp.act_fn.alpha_p",
+        "model.layers.19.mlp.act_fn.alpha_n",
+        "model.layers.19.attention_layernorm.weight",
+        "model.layers.19.feedforward_layernorm.weight"
+      ],
+      "parameter_count": 15206530,
+      "seed": 0,
+      "micro_batch": 1,
+      "bf16_autocast": false,
+      "fisher_mode": "document",
+      "summary": {
+        "document_count": 10,
+        "target_count": 6325,
+        "nll": 3.6800958084588937,
+        "hessian": {
+          "trace": 1274.06823795451,
+          "standard_error": 65.84746409287413,
+          "probe_count": 2,
+          "probe_values": [
+            1208.220773861636,
+            1339.9157020473842
+          ]
+        },
+        "fisher": {
+          "trace": 4.274012808155073,
+          "sum_squared_gradient_norms": 42.74012808155073,
+          "example_count": 10,
+          "example_unit": "document_mean_nll",
+          "standard_error": null,
+          "probe_count": 0
+        }
+      },
+      "selection": {
+        "scope": "tail",
+        "available_documents": 100,
+        "selected_documents": 10,
+        "max_docs": 10,
+        "sampling": "uniform_without_replacement_seeded_then_sorted"
+      }
+    }
+  }
+}

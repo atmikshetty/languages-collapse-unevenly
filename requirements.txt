@@ -1,0 +1,12 @@
+# CPU analysis, figures and tests (what `make test`, `make numbers` and `make figures` need).
+numpy==2.5.4
+matplotlib==3.11.2
+fonttools==4.68.0  # embeds the figure fonts; newer versions change the PDF bytes
+pytest==9.2.0
+# Training, sampling and data preparation (only needed to rerun experiments).
+torch==2.14.1
+transformers==5.20.2
+safetensors==0.8.0
+datasets==5.1.0
+huggingface_hub==2.4.0
+# Sampling also needs vllm==0.31.0 on a Linux machine with a CUDA GPU.

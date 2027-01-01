@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Languages Collapse Unevenly: code and per-document results"
+type: software
+authors:
+  - family-names: Shetty
+    given-names: Atmik
+license: MIT
+version: 1.0.0
+date-released: 2026-12-24
+keywords:
+  - model collapse
+  - multilingual language models
+  - synthetic data
+  - low-resource languages
+preferred-citation:
+  type: article
+  title: "Languages Collapse Unevenly: Multilingual Model Collapse under Recursive Training on Synthetic Text"
+  authors:
+    - family-names: Shetty
+      given-names: Atmik
+  year: 2026
+  doi: 10.5281/zenodo.24517241
+  publisher:
+    name: Zenodo
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24517241
+    description: "Preprint (Zenodo concept DOI; resolves to the latest version)"

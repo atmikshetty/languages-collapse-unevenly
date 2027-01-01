@@ -1,0 +1,23 @@
+{
+  "filter_before_trim": {
+    "rows": 57691,
+    "short": 20,
+    "dup_consumed": 66,
+    "dup_fresh": 17,
+    "heldout_sha1": 0,
+    "kept": 57588,
+    "truncated_last": true,
+    "tokens": 60000000
+  },
+  "consumed_rows": 165888,
+  "sources": [
+    "train-after-pool"
+  ],
+  "lang": "en",
+  "docs": 38282,
+  "tokens": 39621079,
+  "sha256": {
+    "en.bin": "1cf55bdd244a9e22465afb79ad8b51b9e8461c25dac80787f9437f19c1d91794",
+    "en_offsets.npy": "05508f6056d853690cc35ab3c888df44ff1ab4458ff5a29bd8b3c37b5ec5f4c5"
+  }
+}

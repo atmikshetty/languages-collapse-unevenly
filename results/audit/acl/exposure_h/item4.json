@@ -1,0 +1,13 @@
+{
+  "note": "Cost fields are restated as shares of the compute limit registered for this addendum.",
+  "allowed": true,
+  "used_share": 0.6334,
+  "projected_psw_share": 0.1811,
+  "projected_total_share": 0.8154,
+  "mean_measured_s": {
+    "pre_g0": 3793.5661373734474,
+    "a1r1": 2519.900061786175
+  },
+  "reason": "fits the registered limit",
+  "frozen_at": "2026-12-24T11:52:06+0530"
+}

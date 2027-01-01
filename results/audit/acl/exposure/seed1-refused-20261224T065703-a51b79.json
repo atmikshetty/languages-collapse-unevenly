@@ -1,0 +1,14 @@
+{
+  "note": "Cost fields are restated as shares of the compute limit registered for this addendum.",
+  "allowed": false,
+  "used_share": 0.4725,
+  "projected_seed1_share": 0.54,
+  "projected_total_share": 1.0125,
+  "measured_s": {
+    "p-pre_g0": 4298.503779172897,
+    "p-a1r1": 2648.237010240555,
+    "c-pre_g0": 4265.477830171585,
+    "c-a1r1": 2748.736832380295
+  },
+  "reason": "projected seed-1 compute exceeds the registered limit"
+}

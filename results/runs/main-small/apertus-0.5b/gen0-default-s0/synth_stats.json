@@ -1,0 +1,62 @@
+{
+  "en": {
+    "n_docs": 41633,
+    "n_words": 11599395,
+    "types": 315313,
+    "distinct_1": 0.02718357293634711,
+    "distinct_2": 0.30109551116168204,
+    "distinct_3": 0.7166639965231693,
+    "zipf": 0.8929314423364417,
+    "rare_survival": 0.4715351296952236,
+    "script_fraction": NaN,
+    "rare_survival_control": 0.5267579647371069
+  },
+  "hi": {
+    "n_docs": 10892,
+    "n_words": 2234028,
+    "types": 253706,
+    "distinct_1": 0.11356437788604261,
+    "distinct_2": 0.533190682184065,
+    "distinct_3": 0.8686398578101792,
+    "zipf": 0.9093287846249674,
+    "rare_survival": 0.43410326895386336,
+    "script_fraction": NaN,
+    "rare_survival_control": 0.5472016945723703
+  },
+  "bn": {
+    "n_docs": 10250,
+    "n_words": 1549374,
+    "types": 297492,
+    "distinct_1": 0.192007868984506,
+    "distinct_2": 0.8049977714625054,
+    "distinct_3": 0.9808657818382559,
+    "zipf": 0.7755168726047562,
+    "rare_survival": 0.3738980029474836,
+    "script_fraction": 0.9710999893657382,
+    "rare_survival_control": 0.5643019140993849
+  },
+  "sw": {
+    "n_docs": 8247,
+    "n_words": 1291022,
+    "types": 258138,
+    "distinct_1": 0.19994856787878132,
+    "distinct_2": 0.6797021166462943,
+    "distinct_3": 0.9429308042474333,
+    "zipf": 0.8556101510521191,
+    "rare_survival": 0.2574828793679038,
+    "script_fraction": NaN,
+    "rare_survival_control": 0.43912890876886534
+  },
+  "hi_latn": {
+    "n_docs": 7492,
+    "n_words": 1624666,
+    "types": 300457,
+    "distinct_1": 0.1849346265632444,
+    "distinct_2": 0.7074090128551014,
+    "distinct_3": 0.9557668581311526,
+    "zipf": 0.9607051581340692,
+    "rare_survival": 0.34190676552838856,
+    "script_fraction": NaN,
+    "rare_survival_control": 0.5179079970238859
+  }
+}

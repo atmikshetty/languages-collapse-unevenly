@@ -1,0 +1,1192 @@
+{
+  "p2gate-native-v1": {
+    "name": "p2gate-native-v1",
+    "run_dir": "p2gate-native-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_A": {
+        "name": "P2_A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "P2_R": {
+        "name": "P2_R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  },
+  "p2gate-capfix-v1": {
+    "name": "p2gate-capfix-v1",
+    "run_dir": "p2gate-capfix-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_CAP": {
+        "name": "P2_CAP",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 1536,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": false,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": "p2gate-native-v1"
+  },
+  "p2gate-q0g-v1": {
+    "name": "p2gate-q0g-v1",
+    "run_dir": "p2gate-q0g-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_Q0G": {
+        "name": "P2_Q0G",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 1536,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.65,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 1,
+      "close_capped": false,
+      "stopping_mode": "q0g",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": "p2gate-native-v1"
+  },
+  "p2gate-qg0-v1": {
+    "name": "p2gate-qg0-v1",
+    "run_dir": "p2gate-qg0-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_QG0": {
+        "name": "P2_QG0",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 1536,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.65,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 1,
+      "close_capped": false,
+      "stopping_mode": "qg0",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": "p2gate-native-v1"
+  },
+  "p2gate-b4eta2-fixed30m-v1": {
+    "name": "p2gate-b4eta2-fixed30m-v1",
+    "run_dir": "p2gate-b4eta2-fixed30m-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_B4E2": {
+        "name": "P2_B4E2",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 6e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 524288,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": "p2gate-native-v1"
+  },
+  "p2gate-b1eta2-v1": {
+    "name": "p2gate-b1eta2-v1",
+    "run_dir": "p2gate-b1eta2-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_B1E2": {
+        "name": "P2_B1E2",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 6e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": "p2gate-native-v1"
+  },
+  "p2gate-b4eta2-fresh120m-v1": {
+    "name": "p2gate-b4eta2-fresh120m-v1",
+    "run_dir": "p2gate-b4eta2-fresh120m-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_B4E2_120M": {
+        "name": "P2_B4E2_120M",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 120000000,
+    "train": {
+      "lr": 6e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 524288,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": "p2gate-native-v1"
+  },
+  "p2gate-capfix-g2-v1": {
+    "name": "p2gate-capfix-g2-v1",
+    "run_dir": "p2gate-capfix-g2-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_CAP": {
+        "name": "P2_CAP",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 2,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 1536,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": false,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": "p2gate-native-v1"
+  },
+  "p2gate-q0g-g2-v1": {
+    "name": "p2gate-q0g-g2-v1",
+    "run_dir": "p2gate-q0g-g2-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_Q0G": {
+        "name": "P2_Q0G",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 2,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 1536,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.65,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 1,
+      "close_capped": false,
+      "stopping_mode": "q0g",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": "p2gate-native-v1"
+  },
+  "p2gate-qg0-g2-v1": {
+    "name": "p2gate-qg0-g2-v1",
+    "run_dir": "p2gate-qg0-g2-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_QG0": {
+        "name": "P2_QG0",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 2,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 1536,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.65,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 1,
+      "close_capped": false,
+      "stopping_mode": "qg0",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": "p2gate-native-v1"
+  },
+  "p2gate-r120m-v1": {
+    "name": "p2gate-r120m-v1",
+    "run_dir": "p2gate-r120m-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_R_120M": {
+        "name": "P2_R_120M",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2-r120m-v1",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 120000000,
+    "train": {
+      "lr": 6e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 524288,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": "p2gate-native-v1"
+  },
+  "p2seed-native-v1": {
+    "name": "p2seed-native-v1",
+    "run_dir": "p2seed-native-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_A": {
+        "name": "P2_A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "P2_R": {
+        "name": "P2_R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      1,
+      2
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  },
+  "p2share-sw02-v1": {
+    "name": "p2share-sw02-v1",
+    "run_dir": "p2share-sw02-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_SW02_A": {
+        "name": "P2_SW02_A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.58,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.02,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2share-v1",
+        "shares_id": "default"
+      },
+      "P2_SW02_R": {
+        "name": "P2_SW02_R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.58,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.02,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2share-v1",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  },
+  "p2share-sw05-v1": {
+    "name": "p2share-sw05-v1",
+    "run_dir": "p2share-sw05-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_SW05_A": {
+        "name": "P2_SW05_A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.55,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.05,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2share-v1",
+        "shares_id": "default"
+      },
+      "P2_SW05_R": {
+        "name": "P2_SW05_R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.55,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.05,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2share-v1",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  },
+  "p2share-sw10-v1": {
+    "name": "p2share-sw10-v1",
+    "run_dir": "p2share-sw10-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_SW10_A": {
+        "name": "P2_SW10_A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2share-v1",
+        "shares_id": "default"
+      },
+      "P2_SW10_R": {
+        "name": "P2_SW10_R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2share-v1",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  },
+  "p2share-sw30-v1": {
+    "name": "p2share-sw30-v1",
+    "run_dir": "p2share-sw30-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_SW30_A": {
+        "name": "P2_SW30_A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.3,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.3,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2share-v1",
+        "shares_id": "default"
+      },
+      "P2_SW30_R": {
+        "name": "P2_SW30_R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.3,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.3,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2share-v1",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  },
+  "p2seed-sw02-v1": {
+    "name": "p2seed-sw02-v1",
+    "run_dir": "p2seed-sw02-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_SW02_A": {
+        "name": "P2_SW02_A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.58,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.02,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2share-v1",
+        "shares_id": "default"
+      },
+      "P2_SW02_R": {
+        "name": "P2_SW02_R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.58,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.02,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2share-v1",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      1
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  },
+  "p2seed-sw30-v1": {
+    "name": "p2seed-sw30-v1",
+    "run_dir": "p2seed-sw30-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_SW30_A": {
+        "name": "P2_SW30_A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.3,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.3,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2share-v1",
+        "shares_id": "default"
+      },
+      "P2_SW30_R": {
+        "name": "P2_SW30_R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.3,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.3,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "p2share-v1",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      1
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 3e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  },
+  "p2seed-large-v1": {
+    "name": "p2seed-large-v1",
+    "run_dir": "p2seed-large-v1",
+    "model": "apertus-1.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-1.5B",
+    "arms": {
+      "A": {
+        "name": "A",
+        "synthetic": "all",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      },
+      "R": {
+        "name": "R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      1
+    ],
+    "generations": 5,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 2e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 131072,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 1,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  }
+}

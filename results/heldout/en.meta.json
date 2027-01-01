@@ -1,0 +1,50 @@
+{
+  "lang": "en",
+  "source": {
+    "dataset": "HuggingFaceFW/fineweb-edu",
+    "config": "sample-10BT",
+    "text_field": "text"
+  },
+  "revision_requested": null,
+  "revision_resolved": {
+    "sha": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+    "last_modified": "2025-07-11 20:16:53+00:00"
+  },
+  "tokenizer": "swiss-ai/Apertus-v1.1-0.5B",
+  "tokenizer_snapshot": "1b7276176e564fc0cc7d7c3b991a8d653c8b8792",
+  "shuffle": {
+    "seed": 1234,
+    "buffer_size": 10000
+  },
+  "rows_read": 1024,
+  "last_heldout_stream_index": 999,
+  "short_docs_skipped": 0,
+  "verify": {
+    "apertus-0.5b": {
+      "eval_json": "results/runs/main-small/apertus-0.5b/gen0-default-s0/eval.json",
+      "n_docs": 1000,
+      "exact_match": true,
+      "n_mismatch": 0,
+      "first_mismatch": null,
+      "sum_doc_n": 644221,
+      "sum_rebuilt": 644221
+    },
+    "apertus-1.5b": {
+      "eval_json": "results/runs/large/apertus-1.5b/gen0-default-s0/eval.json",
+      "n_docs": 1000,
+      "exact_match": true,
+      "n_mismatch": 0,
+      "first_mismatch": null,
+      "sum_doc_n": 644221,
+      "sum_rebuilt": 644221
+    }
+  },
+  "prepare_language_replay": {
+    "prepare_language_docs": 1000,
+    "identical_token_ids": true
+  },
+  "verified": true,
+  "elapsed_s": 263.1,
+  "npz_sha256": "cf4fcb3ebd86783a1139b0da2e789ff18efbb8a2d72748196f68ff4d26ec95d0",
+  "source_npz_sha256": "35b07fc620660c521c04a4b37175e43b507bb1f7aa899941872c0d403867ba80"
+}

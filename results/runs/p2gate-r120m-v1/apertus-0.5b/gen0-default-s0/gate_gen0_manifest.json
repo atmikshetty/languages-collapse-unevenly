@@ -1,0 +1,51 @@
+{
+  "source": "/vol/runs/p2gate-native-v1/apertus-0.5b/gen0-default-s0",
+  "phase": {
+    "name": "p2gate-r120m-v1",
+    "model": "apertus-0.5b",
+    "arms": [
+      "P2_R_120M"
+    ],
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 120000000,
+    "train": {
+      "lr": 6e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 524288,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 3,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "run": "",
+    "gen0_source": "p2gate-native-v1"
+  },
+  "sha256": {
+    "train.json": "aa6f61e0ee1ad3a2349bfd2bfc832153c1c9ce426110adf3af0f8083a581b2fa",
+    "eval.json": "307a86744a9dfe5b38a7d0a471b3dc7082152510b1e461ad27dc18c344452015",
+    "ckpt/config.json": "dcb217f288a79a6ac662b74740e1b45cb66be47d8ee2d9dd25e5f20491ab833e",
+    "ckpt/generation_config.json": "9d54023c7296b304895aec195846c876d30de4d7f17400b7df9c696585d240f6",
+    "ckpt/model.safetensors": "94d4b0c1670a6c623913b3400d080847e1aa9149aa65b247f358a97c0e9c891c",
+    "ckpt/tokenizer.json": "be12f4375d655cc740864e3a9041bcddd8477942f209d9e7f27f6c8767162638",
+    "ckpt/tokenizer_config.json": "6402140eea6bba984ee25e08d7813b3eb26c1576c00e70ab252f22a0aab24e87"
+  }
+}

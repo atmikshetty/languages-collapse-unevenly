@@ -1,0 +1,14 @@
+{
+  "en": {
+    "n_docs": 91033,
+    "n_words": 10949649,
+    "types": 427708,
+    "distinct_1": 0.03906134342753818,
+    "distinct_2": 0.32067801892025893,
+    "distinct_3": 0.7236817167316613,
+    "zipf": 0.8894076110505921,
+    "rare_survival": 0.42636133118901265,
+    "script_fraction": NaN,
+    "rare_survival_control": 0.5180261067753298
+  }
+}

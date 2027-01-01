@@ -1,0 +1,200 @@
+{
+ "s0": {
+  "generations": 5,
+  "languages": {
+   "en": {
+    "nats_per_token": 0.011095979348982618,
+    "nats_per_token_ci": [
+     0.010094270590498028,
+     0.012319112449181706
+    ],
+    "mbits_per_byte": 3.803162378413834,
+    "mbits_per_byte_ci": [
+     3.4521975009535257,
+     4.240112740616674
+    ],
+    "belebele_total_nats_slope": 292.870918412642,
+    "byte_multiple_of_en": 1.0,
+    "token_multiple_of_en": 1.0,
+    "belebele_multiple_of_en": 1.0
+   },
+   "hi": {
+    "nats_per_token": 0.017577069859252087,
+    "nats_per_token_ci": [
+     0.014049152470763819,
+     0.023004471315416705
+    ],
+    "mbits_per_byte": 4.232004962411735,
+    "mbits_per_byte_ci": [
+     3.3614360739308364,
+     5.526678774847588
+    ],
+    "belebele_total_nats_slope": 683.9292677445803,
+    "byte_multiple_of_en": 1.1127594725988945,
+    "token_multiple_of_en": 1.5840935988100695,
+    "belebele_multiple_of_en": 2.335258384313032
+   },
+   "bn": {
+    "nats_per_token": 0.014167074480923263,
+    "nats_per_token_ci": [
+     0.013193843103739755,
+     0.015070149018978352
+    ],
+    "mbits_per_byte": 3.572922035599191,
+    "mbits_per_byte_ci": [
+     3.3147621151895748,
+     3.806083298832604
+    ],
+    "belebele_total_nats_slope": 1703.7347395463428,
+    "byte_multiple_of_en": 0.9394608171027743,
+    "token_multiple_of_en": 1.2767754909549496,
+    "belebele_multiple_of_en": 5.817357178311084
+   },
+   "sw": {
+    "nats_per_token": 0.03167047540241046,
+    "nats_per_token_ci": [
+     0.027449103565081165,
+     0.03677088545887063
+    ],
+    "mbits_per_byte": 16.015231801043434,
+    "mbits_per_byte_ci": [
+     13.822202810338467,
+     18.497539349999958
+    ],
+    "belebele_total_nats_slope": 2291.5446938254636,
+    "byte_multiple_of_en": 4.211030244709884,
+    "token_multiple_of_en": 2.8542298436518183,
+    "belebele_multiple_of_en": 7.824418710623838
+   },
+   "hi_latn": {
+    "nats_per_token": 0.04559218939672885,
+    "nats_per_token_ci": [
+     0.03964957513187232,
+     0.05292356878301933
+    ],
+    "mbits_per_byte": 21.65151298231245,
+    "mbits_per_byte_ci": [
+     18.967096244464322,
+     24.73804319634953
+    ],
+    "belebele_total_nats_slope": 4133.29374778054,
+    "byte_multiple_of_en": 5.693028808131652,
+    "token_multiple_of_en": 4.108892776635274,
+    "belebele_multiple_of_en": 14.113022112891775
+   }
+  },
+  "order_bytes": [
+   "bn",
+   "en",
+   "hi",
+   "sw",
+   "hi_latn"
+  ],
+  "order_tokens": [
+   "en",
+   "bn",
+   "hi",
+   "sw",
+   "hi_latn"
+  ]
+ },
+ "s1": {
+  "generations": 5,
+  "languages": {
+   "en": {
+    "nats_per_token": 0.01096963193856199,
+    "nats_per_token_ci": [
+     0.009988859562446224,
+     0.012132377348787967
+    ],
+    "mbits_per_byte": 3.759856627491932,
+    "mbits_per_byte_ci": [
+     3.4014521042208,
+     4.187176238126593
+    ],
+    "belebele_total_nats_slope": 304.1320227883087,
+    "byte_multiple_of_en": 1.0,
+    "token_multiple_of_en": 1.0,
+    "belebele_multiple_of_en": 1.0
+   },
+   "hi": {
+    "nats_per_token": 0.016957306802739793,
+    "nats_per_token_ci": [
+     0.013574291698081062,
+     0.02215117187548902
+    ],
+    "mbits_per_byte": 4.082785533253089,
+    "mbits_per_byte_ci": [
+     3.229982572022521,
+     5.318905185028847
+    ],
+    "belebele_total_nats_slope": 667.7411177201673,
+    "byte_multiple_of_en": 1.085888622294774,
+    "token_multiple_of_en": 1.5458409997448581,
+    "belebele_multiple_of_en": 2.1955633333124838
+   },
+   "bn": {
+    "nats_per_token": 0.01351078307643389,
+    "nats_per_token_ci": [
+     0.012541739967298434,
+     0.01444886290336289
+    ],
+    "mbits_per_byte": 3.407405998817431,
+    "mbits_per_byte_ci": [
+     3.1438639729180626,
+     3.6656604978949594
+    ],
+    "belebele_total_nats_slope": 1372.5112651478191,
+    "byte_multiple_of_en": 0.9062595562561095,
+    "token_multiple_of_en": 1.2316532726078884,
+    "belebele_multiple_of_en": 4.512879809776416
+   },
+   "sw": {
+    "nats_per_token": 0.031100527559071663,
+    "nats_per_token_ci": [
+     0.027079985308569348,
+     0.035732136643549406
+    ],
+    "mbits_per_byte": 15.727018671635225,
+    "mbits_per_byte_ci": [
+     13.605838255033749,
+     18.135466230622303
+    ],
+    "belebele_total_nats_slope": 2155.681488869404,
+    "byte_multiple_of_en": 4.182877229051727,
+    "token_multiple_of_en": 2.8351477728019954,
+    "belebele_multiple_of_en": 7.087979322617624
+   },
+   "hi_latn": {
+    "nats_per_token": 0.04480288433902036,
+    "nats_per_token_ci": [
+     0.03897073839442283,
+     0.05192843712575446
+    ],
+    "mbits_per_byte": 21.27667578036825,
+    "mbits_per_byte_ci": [
+     18.655029531514227,
+     24.210141774638934
+    ],
+    "belebele_total_nats_slope": 4087.3447415438563,
+    "byte_multiple_of_en": 5.65890614679134,
+    "token_multiple_of_en": 4.084265050090055,
+    "belebele_multiple_of_en": 13.439376439451282
+   }
+  },
+  "order_bytes": [
+   "bn",
+   "en",
+   "hi",
+   "sw",
+   "hi_latn"
+  ],
+  "order_tokens": [
+   "en",
+   "bn",
+   "hi",
+   "sw",
+   "hi_latn"
+  ]
+ }
+}

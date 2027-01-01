@@ -1,0 +1,57 @@
+{
+  "acl-r30matched-v1": {
+    "name": "acl-r30matched-v1",
+    "run_dir": "acl-r30matched-v1",
+    "model": "apertus-0.5b",
+    "model_id": "swiss-ai/Apertus-v1.1-0.5B",
+    "arms": {
+      "P2_R": {
+        "name": "P2_R",
+        "synthetic": "none",
+        "real_fraction": 0.0,
+        "accumulate": false,
+        "chained": false,
+        "shares": {
+          "en": 0.5,
+          "hi": 0.15,
+          "bn": 0.15,
+          "sw": 0.1,
+          "hi_latn": 0.1
+        },
+        "real_slice_policy": "legacy",
+        "shares_id": "default"
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "generations": 1,
+    "tokens_per_gen": 30000000,
+    "train": {
+      "lr": 6e-05,
+      "warmup_frac": 0.02,
+      "min_lr_frac": 0.1,
+      "weight_decay": 0.1,
+      "seq_len": 2048,
+      "global_batch_tokens": 524288,
+      "micro_batch": 8,
+      "grad_clip": 1.0,
+      "compile": true,
+      "grad_ckpt": false
+    },
+    "sample": {
+      "prefix_tokens": 32,
+      "max_new_tokens": 512,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gpu_memory_utilization": 0.85,
+      "max_num_seqs": 2048,
+      "max_num_batched_tokens": 32768,
+      "engines": 1,
+      "close_capped": true,
+      "stopping_mode": "off",
+      "anchor_ckpt": ""
+    },
+    "gen0_source": ""
+  }
+}

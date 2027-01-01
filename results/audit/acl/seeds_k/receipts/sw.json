@@ -1,0 +1,23 @@
+{
+  "filter": {
+    "rows": 38415,
+    "short": 0,
+    "dup_consumed": 0,
+    "dup_fresh": 0,
+    "heldout_sha1": 0,
+    "kept": 38415,
+    "truncated_last": true,
+    "tokens": 39621079
+  },
+  "consumed_rows": 94208,
+  "sources": [
+    "train-after-pool"
+  ],
+  "lang": "sw",
+  "docs": 38415,
+  "tokens": 39621079,
+  "sha256": {
+    "sw.bin": "edd8bf639e0c2a10310b468d228cd114ed9e0b4d812933c4fee7dab963787785",
+    "sw_offsets.npy": "aaf0d90d8c3a2a6ef2fafff1fcbb41a19bae91798f3ffdd5b04ceeb728ec1959"
+  }
+}

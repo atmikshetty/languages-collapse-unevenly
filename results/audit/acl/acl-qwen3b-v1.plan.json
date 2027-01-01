@@ -1,0 +1,61 @@
+{
+  "phase": "acl-qwen3b-v1",
+  "chosen": {
+    "name": "C3",
+    "grad_ckpt": true,
+    "micro_batch": 8,
+    "tok_per_s": 5850.7193167870955
+  },
+  "seed0_timeouts": {
+    "g0": 12060,
+    "r1": 7310,
+    "a1": 7823
+  },
+  "candidates": [
+    {
+      "name": "C1",
+      "grad_ckpt": false,
+      "micro_batch": 2,
+      "error": null,
+      "steps": 6,
+      "first_loss": 2.1803274527192116,
+      "wall_s": 204.74706101417542,
+      "tok_per_s": 6456.48252996714,
+      "oom_fallback": false,
+      "peak_reserved_gib": 75.07421875,
+      "peak_allocated_gib": 73.61319160461426,
+      "passed": false
+    },
+    {
+      "name": "C2",
+      "grad_ckpt": false,
+      "micro_batch": 1,
+      "error": null,
+      "steps": 6,
+      "first_loss": 1.9329869551584125,
+      "wall_s": 224.74961519241333,
+      "tok_per_s": 5570.657893829675,
+      "oom_fallback": false,
+      "peak_reserved_gib": 70.84375,
+      "peak_allocated_gib": 62.79737329483032,
+      "passed": true
+    },
+    {
+      "name": "C3",
+      "grad_ckpt": true,
+      "micro_batch": 8,
+      "error": null,
+      "steps": 6,
+      "first_loss": 1.605823040008545,
+      "wall_s": 255.4378538131714,
+      "tok_per_s": 5850.7193167870955,
+      "oom_fallback": false,
+      "peak_reserved_gib": 63.951171875,
+      "peak_allocated_gib": 60.3711371421814,
+      "passed": true
+    }
+  ],
+  "gpu": "NVIDIA A100 80GB PCIe, 81920 MiB",
+  "probe_receipt": "runs/analysis/acl/qwen3b/probe-20261224T100227-39adf1.json",
+  "probe_receipt_sha256": "944ddf8476e5f270ff8d7363b4a9a1f22a7cb56d0b5830b33d3660f142579f8b"
+}

@@ -1,0 +1,10 @@
+{
+  "lang": "sw",
+  "train_docs": 32920,
+  "train_tokens": 28350059,
+  "heldout_docs": 1000,
+  "prefix_docs": 60000,
+  "tail_docs": 100,
+  "word_types": 440378,
+  "rare_vocab": 122634
+}

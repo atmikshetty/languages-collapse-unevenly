@@ -1,0 +1,13 @@
+{
+  "note": "Cost fields are restated as shares of the compute limit registered for this addendum.",
+  "allowed": [
+    "phi-s0",
+    "p-s1",
+    "c-s1",
+    "phi-s1"
+  ],
+  "per_cell_share": 0.2077,
+  "projected_total_share": 0.8356,
+  "reason": "fits the registered limit",
+  "frozen_at": "2026-12-24T09:49:17+0530"
+}

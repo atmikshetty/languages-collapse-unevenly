@@ -1,0 +1,10 @@
+{
+  "lang": "en",
+  "train_docs": 104457,
+  "train_tokens": 94500192,
+  "heldout_docs": 1000,
+  "prefix_docs": 60000,
+  "tail_docs": 100,
+  "word_types": 622644,
+  "rare_vocab": 202727
+}

@@ -1,0 +1,24 @@
+{
+  "filter": {
+    "rows": 22748,
+    "short": 0,
+    "dup_consumed": 0,
+    "dup_fresh": 0,
+    "heldout_sha1": 0,
+    "kept": 22748,
+    "truncated_last": false,
+    "tokens": 39621079
+  },
+  "consumed_rows": 75264,
+  "sources": [
+    "train-after-pool",
+    "test"
+  ],
+  "lang": "hi_latn",
+  "docs": 22748,
+  "tokens": 39621079,
+  "sha256": {
+    "hi_latn.bin": "fcba8545ac2b25fd7a21e25099a178a03a127826a127f4c3d9385a1eb51a8e19",
+    "hi_latn_offsets.npy": "8ca1581832bf0e838222c3a9cbdd02735938b67a75f7996688c6d47b1d41549e"
+  }
+}

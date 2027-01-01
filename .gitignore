@@ -1,0 +1,12 @@
+# build outputs
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+# local files
+.env
+.env.*
+/runs/
